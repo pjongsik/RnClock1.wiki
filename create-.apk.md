@@ -11,4 +11,4 @@ npx react-native bundle --platform android --dev false --entry-file index.js --b
 [참고블로그](https://velog.io/@ioijhioi/React-native-.apk%ED%8C%8C%EC%9D%BC-%EC%B6%94%EC%B6%9C%ED%95%98%EA%B8%B0)
 
 -----
-1, 2는 왜 해야하는지 모르겠음
+2를 하고 실행해야 apk 파일이 업데이트됨
